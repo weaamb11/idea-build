@@ -1,7 +1,7 @@
 {
   "name": "idea-build",
   "displayName": "Idea Build",
-  "version": "0.7.0",
+  "version": "0.7.1",
   "description": "Idea Build: seven steps from a raw idea to the right-sized build (adopt what exists, just do it, a skill, a plugin or an app): Idea, Grill, Size, Map, Specs, Build, Polish, plus Audit for any existing skill. Wraps the original Grill with docs, Wayfinder, skill-creator and Superpowers skills instead of copying them, so their updates flow through.",
   "author": {
     "name": "Weaam"
@@ -14,7 +14,11 @@
     "interview",
     "wayfinder",
     "skills",
-    "plugins"
+    "plugins",
+    "agent-skills",
+    "codex",
+    "hermes",
+    "grok"
   ],
   "dependencies": [
     "mattpocock-skills@claude-plugins-official",

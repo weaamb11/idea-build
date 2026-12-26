@@ -66,7 +66,7 @@ Skills marked "you type them" are user-only by their author's design: a step may
 
 Ponytail is optional: steps use it when available and apply its reuse ladder by hand when not. `ponytail-task-to-pr` pushes to GitHub, so a step may suggest it but never runs it.
 
-If an upstream skill is missing, say which plugin to install (`claude plugin install <plugin>@claude-plugins-official`) and continue with the closest fallback, saying so.
+If an upstream skill is missing, say which plugin to install (in Claude Code: `claude plugin install <plugin>@claude-plugins-official`; in other agents: `docs/other-agents.md` next to this file has the commands) and continue with the closest fallback, saying so.
 
 ## House rules
 
