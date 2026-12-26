@@ -1,0 +1,19 @@
+{
+  "name": "idea-build-marketplace",
+  "owner": {
+    "name": "Weaam"
+  },
+  "description": "Idea Build: from a raw idea to the right-sized build.",
+  "allowCrossMarketplaceDependenciesOn": [
+    "claude-plugins-official"
+  ],
+  "plugins": [
+    {
+      "name": "idea-build",
+      "source": "./",
+      "displayName": "Idea Build",
+      "category": "productivity",
+      "description": "Seven steps from a raw idea to the right-sized build: Idea, Grill, Size, Map, Specs, Build, Polish."
+    }
+  ]
+}

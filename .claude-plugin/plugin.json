@@ -1,0 +1,25 @@
+{
+  "name": "idea-build",
+  "displayName": "Idea Build",
+  "version": "0.7.0",
+  "description": "Idea Build: seven steps from a raw idea to the right-sized build (adopt what exists, just do it, a skill, a plugin or an app): Idea, Grill, Size, Map, Specs, Build, Polish, plus Audit for any existing skill. Wraps the original Grill with docs, Wayfinder, skill-creator and Superpowers skills instead of copying them, so their updates flow through.",
+  "author": {
+    "name": "Weaam"
+  },
+  "license": "MIT",
+  "keywords": [
+    "planning",
+    "scoping",
+    "requirements",
+    "interview",
+    "wayfinder",
+    "skills",
+    "plugins"
+  ],
+  "dependencies": [
+    "mattpocock-skills@claude-plugins-official",
+    "superpowers@claude-plugins-official",
+    "skill-creator@claude-plugins-official"
+  ],
+  "repository": "https://github.com/weaamb11/idea-build"
+}
